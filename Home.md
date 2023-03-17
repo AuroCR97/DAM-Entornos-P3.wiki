@@ -1,6 +1,7 @@
 Welcome to the DAM-Entornos-P3 wiki!
 
-Vamos a realizar el siguiente poryecto, os lo dejo aquí detalladamente:
+Vamos a realizar el siguiente proyecto juntos, por lo que os voy a dejar unas indicaciones a seguir a la hora de trabajar juntos.
+Os voy a dejar creadas las clases donde vais a trabajar 
 
 Para hacer el desarrollo vamos a utilizar el plugin ya integrado en Eclipse
 para trabajar en Git, que nos facilitará hacer push y commit, crear y cambiar de rama... 
