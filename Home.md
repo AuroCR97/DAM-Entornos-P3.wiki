@@ -1,13 +1,29 @@
 Welcome to the DAM-Entornos-P3 wiki!
 
 Vamos a realizar el siguiente proyecto juntos, por lo que os voy a dejar unas indicaciones a seguir a la hora de trabajar juntos.
-Os voy a dejar creadas las clases donde vais a trabajar 
+
+##La URI que debéis importar es la siguiente: https://github.com/AuroCR97/DAM-Entornos-P3.git y ahí podréis empezar a desarrollar
+
+###Puntualizaciones:
+Debéis desde Eclipse, en la Import, importar la URi que encontraís en la línea anterior, introducís vuestro usuario y contraseña y lo guardáis en el directorio que queráis y tengáis ubicado.
+Recordar que a la hora de trabajar deberéis hacer un Pull antes de empezar, un Commit para actualizar vuestro proyecto en local y Pull Request para subir el proyecto que yo os aprobaré.
+Es importante que vayáis moviendo el estado de la tarea asignada en el Proyects de Github para poder ir viendo cómo vamos en el proyecto de cara al Sprint final, y sobretodo, para que los demás con los que compartir clase en las tareas vean en que punto estamos.
+
+1º Importaros el repositorio en vuestro Eclipse, desde Eclipse
+2º El acceso a la rama main y dev va a estar restringido para evitar problemas
+3º Debéis cada uno crearos desde Eclipse una rama nueva con vuestro nombre para poder trabajar en ella
+4º Recordar hacer Pull antes de empezar a trabajar, para poder actualizar el repositorio de vuestro ordenador
+5º Si compartís tarea, solo deberéis tener una clase, por lo que debéis hablar con vuestro compañero para ver quién crea la clase y trabajar sobre la misma la clase los dos.
+6º Para subir vuestra tarea del proyecto debéis realizar un commit y un Pull Request, para poder revisar el resultados
+8º Lo vamos a hacer genial 🥇 
+
+Si tenéis dudas escribirme, también os dejo más abajo el tutorial que había en la práctica sobre git y eclipse juntos
 
 Para hacer el desarrollo vamos a utilizar el plugin ya integrado en Eclipse
 para trabajar en Git, que nos facilitará hacer push y commit, crear y cambiar de rama... 
 Tenéis un muy buen tutorial aquí: https://github.com/utnfrrojava/eclipse-git-tutorial
 
-Al proyecto debemos realizar las siguientes mejoras, cada una en una función diferente:
+Os dejo un esquema del proyecto completo:
 
 # Array
 * Calcular máximo
