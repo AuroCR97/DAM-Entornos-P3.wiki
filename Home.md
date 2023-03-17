@@ -2,9 +2,9 @@ Welcome to the DAM-Entornos-P3 wiki!
 
 Vamos a realizar el siguiente proyecto juntos, por lo que os voy a dejar unas indicaciones a seguir a la hora de trabajar juntos.
 
-##La URI que debéis importar es la siguiente: https://github.com/AuroCR97/DAM-Entornos-P3.git y ahí podréis empezar a desarrollar
+## La URI que debéis importar es la siguiente: https://github.com/AuroCR97/DAM-Entornos-P3.git y ahí podréis empezar a desarrollar
 
-###Puntualizaciones:
+### Puntualizaciones:
 Debéis desde Eclipse, en la Import, importar la URi que encontraís en la línea anterior, introducís vuestro usuario y contraseña y lo guardáis en el directorio que queráis y tengáis ubicado.
 Recordar que a la hora de trabajar deberéis hacer un Pull antes de empezar, un Commit para actualizar vuestro proyecto en local y Pull Request para subir el proyecto que yo os aprobaré.
 Es importante que vayáis moviendo el estado de la tarea asignada en el Proyects de Github para poder ir viendo cómo vamos en el proyecto de cara al Sprint final, y sobretodo, para que los demás con los que compartir clase en las tareas vean en que punto estamos.
