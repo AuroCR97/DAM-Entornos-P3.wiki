@@ -9,13 +9,13 @@ Debéis desde Eclipse, en la opción Import, importar la URi que encontraís en 
 Recordar que a la hora de trabajar deberéis hacer un Pull antes de empezar, un Commit para actualizar vuestro proyecto en local y Pull Request para subir el proyecto que yo os aprobaré.
 Es importante que vayáis moviendo el estado de la tarea asignada en el Proyects de Github para poder ir viendo cómo vamos en el proyecto de cara al Sprint final, y sobretodo, para que los demás con los que compartir clase en las tareas vean en que punto estamos.
 
-1º Importaros el repositorio en vuestro Eclipse, desde Eclipse
-2º El acceso a la rama main y dev va a estar restringido para evitar problemas
-3º Debéis cada uno crearos desde Eclipse una rama nueva con vuestro nombre para poder trabajar en ella
-4º Recordar hacer Pull antes de empezar a trabajar, para poder actualizar el repositorio de vuestro ordenador
-5º Si compartís tarea, solo deberéis tener una clase, por lo que debéis hablar con vuestro compañero para ver quién crea la clase y trabajar sobre la misma la clase los dos.
-6º Para subir vuestra tarea del proyecto debéis realizar un commit y un Pull Request, para poder revisar el resultados
-8º Lo vamos a hacer genial 🥇 
+1. Importaros el repositorio en vuestro Eclipse, desde Eclipse
+1. El acceso a la rama main y dev va a estar restringido para evitar problemas
+1. Debéis cada uno crearos desde Eclipse una rama nueva con vuestro nombre para poder trabajar en ella
+1. Recordar hacer Pull antes de empezar a trabajar, para poder actualizar el repositorio de vuestro ordenador
+1. Si compartís tarea, solo deberéis tener una clase, por lo que debéis hablar con vuestro compañero para ver quién crea la clase y trabajar sobre la misma la clase los dos.
+1. Para subir vuestra tarea del proyecto debéis realizar un commit y un Pull Request, para poder revisar el resultados
+1. Lo vamos a hacer genial 🥇 
 
 En cuánto al desarrollo del proyecto os he dejado en los comentarios de las tareas una explicación de cómo desarrollar cada una de las tareas, recordar hacerlo en los métodos de la clase correspondiente.
 
