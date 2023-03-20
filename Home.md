@@ -7,17 +7,17 @@ Vamos a realizar el siguiente proyecto juntos, por lo que os voy a dejar unas in
 ### Puntualizaciones:
 Debéis desde Eclipse, en la opción Import, importar la URi que encontraís en la línea anterior, introducís vuestro usuario y contraseña y lo guardáis en el directorio que queráis y tengáis ubicado.
 Recordar que a la hora de trabajar deberéis hacer un Pull antes de empezar, un Commit para actualizar vuestro proyecto en local y Pull Request para subir el proyecto que yo os aprobaré.
-Es importante que vayáis moviendo el estado de la tarea asignada en el Proyects de Github para poder ir viendo cómo vamos en el proyecto de cara al Sprint final, y sobretodo, para que los demás con los que compartir clase en las tareas vean en que punto estamos.
+Es importante que vayáis moviendo el estado de la tarea asignada en el Proyects de Github para poder ir viendo cómo vamos en el proyecto de cara al Sprint final, y sobretodo, para que los demás con los que compartimos clase puedan ver en las tareas vean en que punto estamos.
 
-1. Importaros el repositorio en vuestro Eclipse, desde Eclipse
-1. El acceso a la rama main y dev va a estar restringido para evitar problemas
-1. Debéis cada uno crearos desde Eclipse una rama nueva con vuestro nombre para poder trabajar en ella
-1. Recordar hacer Pull antes de empezar a trabajar, para poder actualizar el repositorio de vuestro ordenador
-1. Si compartís tarea, solo deberéis tener una clase, por lo que debéis hablar con vuestro compañero para ver quién crea la clase y trabajar sobre la misma la clase los dos.
-1. Para subir vuestra tarea del proyecto debéis realizar un commit y un Pull Request, para poder revisar el resultados
-1. Lo vamos a hacer genial 🥇 
+* Importaros el repositorio en vuestro Eclipse, desde Eclipse
+* El acceso a la rama main y dev va a estar restringido para evitar problemas
+* Debéis cada uno crearos una rama nueva (bien desde Eclipse en "Team-Switch to-new branch" o bien desde GitHub en el "branch" del proyecto) con vuestro nombre (ej: AuroraDev) para poder trabajar en ella
+* Recordar hacer Pull antes de empezar a trabajar, para poder actualizar el repositorio de vuestro ordenador
+* Os dejo ya creadas las diferentes clases y el Start, recordar que algunos vais a trabajar sobre la misma la clase dos
+* Para subir vuestra tarea del proyecto debéis realizar un commit y un Pull Request, para poder revisar el resultados, IMP que cuando hagais el push os aseguréis que me lo hacéis a mí y no a Adri
+* Lo vamos a hacer genial 🥇 
 
-En cuánto al desarrollo del proyecto os he dejado en los comentarios de las tareas una explicación de cómo desarrollar cada una de las tareas, recordar hacerlo en los métodos de la clase correspondiente.
+En cuánto al desarrollo del proyecto os he dejado en los comentarios de las tareas una explicación de cómo desarrollar cada una de las tareas, recordar hacerlo en métodos y en la clase correspondiente.
 
 Si tenéis dudas escribirme, también os dejo más abajo el tutorial que había en la práctica sobre git y eclipse juntos
 
